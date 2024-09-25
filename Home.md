@@ -37,6 +37,6 @@ By using a database driver, we avoid reinventing the wheel and ensure that our a
 
 This wiki is a work in progress, and parts of it may still be under construction.
 
-- [Architecture](./Architecture.md) : Provides a high-level overview of the system's structure, describing the main components and their interactions, and explaining the design principles and architectural patterns used.
+- [Architecture](./Architecture) : Provides a high-level overview of the system's structure, describing the main components and their interactions, and explaining the design principles and architectural patterns used.
 
-- [System Design](./SystemDesign.md) : Offers technical specifications for implementation, explaining how each component works internally.
+- [System Design](./SystemDesign) : Offers technical specifications for implementation, explaining how each component works internally.
