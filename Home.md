@@ -1,11 +1,18 @@
-Welcome to litepg-rs Wiki !!
+# Welcome to the litepg-rs Wiki!
 
-**litepg-rs** is a lightweight PostgreSQL driver written in Rust, developed to explore and understand the fundamentals of database driver implementation. It focuses on the core aspects of establishing connections, executing queries, and handling responses directly with a PostgreSQL database. By stripping down to the essentials, it serves as an educational tool for developers looking to deepen their knowledge of Rust and database interaction protocols.
+**litepg-rs** is a minimal PostgreSQL driver written in Rust, created as a collaborative project to explore and understand the inner workings of database drivers. This project is ideal for anyone curious about how databases (backend) and their drivers (frontend) communicate at a low level. While we primarily focus on developing the driver (frontend), we will also delve into fundamental database concepts to provide a comprehensive understanding.
 
-This wiki is a work in progress, and parts of it may still under construction .
+Our main objectives are:
 
-- [Introduction](Introduction.md)
+- **Learning Essential Features**: Together, we will explore all the key features required for a functional database driver.
+
+- **System Design from Specifications**: We aim to understand how to design a system based on formal specifications, enhancing our problem-solving skills.
+
+- **Encouraging Creative Thinking**: We'll challenge ourselves to think outside the box and approach problems innovatively.
+
+Although the driver we develop won't be production-ready, it will serve as a valuable educational tool for learning and experimentation. By participating in this project, we will gain hands-on experience with network programming, protocol implementation, and system design in **Rust**.
+
+This wiki is a work in progress, and parts of it may still be under construction.
 
 - [Architecture](Architecture.md)
-
 - [System Design](SystemDesign.md)
