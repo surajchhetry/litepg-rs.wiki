@@ -1,8 +1,9 @@
 ## Documentation
 
 - [Home](home)
-- [Architecture](Setup-Instructions)
-- [API Documentation](API-Documentation)
-- [Troubleshooting](Troubleshooting)
+- [Architecture](Architecture)
+- [System Design](System-Design)
+- [References](References)
+- [Questions](Questions)
 
 
